@@ -21,7 +21,7 @@ const Experience = () => {
 
     return (
         <section id="experience" className="py-24 border-t border-zinc-200 dark:border-zinc-800 bg-zinc-50/50 dark:bg-zinc-900/10">
-            <div className="max-w-5xl mx-auto px-6">
+            <div className="max-w-6xl mx-auto px-6">
                 <h2 className="text-3xl font-bold tracking-tight text-zinc-900 dark:text-zinc-50 mb-12">
                     Work Experience <span className="text-purple-600 dark:text-purple-400">.</span>
                 </h2>
