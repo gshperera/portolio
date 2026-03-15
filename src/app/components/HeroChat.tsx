@@ -36,7 +36,7 @@ const HeroChat = () => {
         setIsLoading(true);
 
         try {
-            const response = await fetch("http://localhost:8000/api/chat", {
+            const response = await fetch("https://portfolio-assistant-7yz9.onrender.com/api/chat", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify({ messages: newMessages }),
