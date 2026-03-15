@@ -5,7 +5,7 @@ import HeroChat from './HeroChat';
 const Hero = () => {
   return (
     <section className="min-h-screen flex items-center pt-16">
-            <div className="max-w-5xl mx-auto px-6 w-full">
+            <div className="max-w-6xl mx-auto px-6 w-full">
                 <div className="flex flex-col md:flex-row items-center gap-12">
                     <div className="space-y-6 flex-1">
                         <h1 className="text-5xl md:text-7xl font-bold tracking-tighter text-zinc-900 dark:text-zinc-50">
